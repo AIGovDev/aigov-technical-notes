@@ -12,6 +12,8 @@ A collection of reproducible engineering notes: interpreting agent authorization
 - [Receipt versus effect](03-receipt-versus-effect.md) — two contrasting data-system fixtures from a publicly inspectable (unmerged) integration PR.
 - [Read-only snapshot preflight](snapshot-preflight.md) — verify a specific research archive and its manifest without starting the runtime.
 
+- [Verified native runtime reference packets](reference-packets.md) — eight reproducible archives, independently read target state where applicable, native versions, evidence checks and scoped limits.
+
 Each note identifies its source, reproducible commands, and limitations; the source implementation is not copied into these notes. Technical context: [AIGov Core](https://github.com/AIGovDev/aigov-core), [integration catalog](https://github.com/AIGovDev/aigov-integrations), and [pinned research snapshot](https://github.com/AIGovDev/aigov-integrations/releases/tag/core-repro-b5c898ec).
 
 This material was prepared with AI assistance and validated against scoped public artifacts. No external framework endorsement, production security guarantee or customer adoption is claimed. Licensed AGPL-3.0-only; linked projects retain their licenses.
